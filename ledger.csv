@@ -1,0 +1,9 @@
+ticker,shares,value,purchased,type,note
+FSDAX,1213.573,34975.17,2026-07-17,mutual_fund,STALE as of 2026-08-21 - RE-VERIFY before any trade
+FSAGX,356.397,24545.06,2026-05-01,mutual_fund,STALE + purchase date UNVERIFIED
+FSLEX,385.579,19861.17,2026-07-17,mutual_fund,STALE as of 2026-08-21 - RE-VERIFY before any trade
+FIDRX,230.963,16620.09,2026-07-17,mutual_fund,STALE as of 2026-08-21 - RE-VERIFY before any trade
+FSUTX,63.327,8229.97,2026-07-10,mutual_fund,STALE - last purchase was a $32.55 dividend REINVESTMENT
+XLE,91.468,5829.25,2026-05-01,etf,STALE + purchase date UNVERIFIED
+FSELX,15.379,937.65,2026-07-09,mutual_fund,STALE - residual - $0 cost basis - lot date unverified
+FSPTX,1.845,99.42,2026-07-09,mutual_fund,STALE - residual - $0 cost basis - lot date unverified
